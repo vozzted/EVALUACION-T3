@@ -1,0 +1,16 @@
+C:\Users\victo\OneDrive\Escritorio\TAREA_FA\semana12 ejercicio\bin\Debug\semana12 ejercicio.exe.config
+C:\Users\victo\OneDrive\Escritorio\TAREA_FA\semana12 ejercicio\bin\Debug\semana12 ejercicio.exe
+C:\Users\victo\OneDrive\Escritorio\TAREA_FA\semana12 ejercicio\bin\Debug\semana12 ejercicio.pdb
+C:\Users\victo\OneDrive\Escritorio\TAREA_FA\semana12 ejercicio\obj\Debug\semana12 ejercicio.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Escritorio\TAREA_FA\semana12 ejercicio\obj\Debug\semana12 ejercicio.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Escritorio\TAREA_FA\semana12 ejercicio\obj\Debug\semana12 ejercicio.exe
+C:\Users\victo\OneDrive\Escritorio\TAREA_FA\semana12 ejercicio\obj\Debug\semana12 ejercicio.pdb
+C:\Users\victo\OneDrive\Escritorio\TAREA_FA\semana12 ejercicio\obj\Debug\semana12 ejercicio.exe.config
+C:\Users\victo\OneDrive\Escritorio\semana12 ejercicio\bin\Debug\semana12 ejercicio.exe.config
+C:\Users\victo\OneDrive\Escritorio\semana12 ejercicio\bin\Debug\semana12 ejercicio.exe
+C:\Users\victo\OneDrive\Escritorio\semana12 ejercicio\bin\Debug\semana12 ejercicio.pdb
+C:\Users\victo\OneDrive\Escritorio\semana12 ejercicio\obj\Debug\semana12 ejercicio.csproj.AssemblyReference.cache
+C:\Users\victo\OneDrive\Escritorio\semana12 ejercicio\obj\Debug\semana12 ejercicio.exe.config
+C:\Users\victo\OneDrive\Escritorio\semana12 ejercicio\obj\Debug\semana12 ejercicio.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Escritorio\semana12 ejercicio\obj\Debug\semana12 ejercicio.exe
+C:\Users\victo\OneDrive\Escritorio\semana12 ejercicio\obj\Debug\semana12 ejercicio.pdb
